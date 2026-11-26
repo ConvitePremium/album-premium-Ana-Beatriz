@@ -1,0 +1,10 @@
+ÁLBUM ONLINE V5 — ANA BEATRIZ
+Tema: azul-marinho, azul oceano e dourado bronze.
+ID do evento: ana-beatriz
+Cadastre esse ID no Painel Administrativo.
+
+ATENÇÃO: assets/moldura.png é a moldura de exemplo do ZIP original.
+Substitua pela moldura PNG transparente personalizada da Ana Beatriz antes de publicar.
+
+Envie os arquivos à raiz do repositório e ative GitHub Pages.
+Supabase preservado. Teste upload e visualização.
